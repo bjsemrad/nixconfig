@@ -22,13 +22,12 @@
       type = "git";
       url = "https://github.com/hyprwm/Hyprland";
       submodules = true;
-      ref = "refs/tags/v0.56.2";
+      ref = "refs/tags/v0.57.2";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     hyprland-scroll-overview = {
-      # Pinned: newer main targets Hyprland git (src/workspace/* headers), not v0.56.x.
-      url = "github:yayuuu/hyprland-scroll-overview/07a944e4d16f11d2d9be6ce10bea74a6f1e5f2ae";
+      url = "github:yayuuu/hyprland-scroll-overview";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.hyprland.follows = "hyprland";
     };
