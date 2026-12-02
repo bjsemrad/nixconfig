@@ -102,7 +102,8 @@ in
       local bg_d = 0xff181b20
       local bg_yellow = 0xffe8c88c
       local black = 0xff0e1013
-      local blue = 0xff4fa6ed
+      local blue = 0xff7fb4ca
+      --0xff4fa6ed
       local cyan = 0xff48b0bd
       local dark_cyan = 0xff266269
       local dark_purple = 0xff7e3992

@@ -11,5 +11,7 @@
     ".config/ghostty/themes/onedark-warmer".source = ./onedark-warmer;
     ".config/ghostty/themes/onedark".source = ./onedark;
     ".config/ghostty/themes/matteblack".source = ./matteblack;
+    ".config/ghostty/themes/kanso-zen".source = ./kanso-zen;
+    ".config/ghostty/themes/kanso-ink".source = ./kanso-ink;
   };
 }
