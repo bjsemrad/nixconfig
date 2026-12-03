@@ -26,11 +26,11 @@
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hyprland-scroll-overview = {
-      url = "github:yayuuu/hyprland-scroll-overview";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.hyprland.follows = "hyprland";
-    };
+    # hyprland-scroll-overview = {
+    #   url = "github:yayuuu/hyprland-scroll-overview";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    #   inputs.hyprland.follows = "hyprland";
+    # };
 
     hyprland-systeminfo = {
       type = "git";
