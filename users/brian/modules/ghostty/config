@@ -893,57 +893,45 @@ keybind = ctrl+shift+a=select_all
 keybind = ctrl+plus=increase_font_size:1
 keybind = ctrl+minus=decrease_font_size:1
 keybind = ctrl+shift+w=close_surface
+keybind = ctrl+t=new_tab
+keybind = ctrl+w=close_tab
+keybind = ctrl+tab=next_tab
+keybind = ctrl+shift+tab=previous_tab
 keybind = shift+end=scroll_to_bottom
 keybind = ctrl+shift+i=inspector:toggle
 
 keybind = ctrl+equal=unbind
 keybind = ctrl+comma=unbind
 keybind = ctrl+alt+up=unbind
-keybind = ctrl+page_down=unbind
 keybind = shift+up=unbind
-keybind = alt+five=unbind
 keybind = super+ctrl+right_bracket=unbind
 keybind = ctrl+shift+o=unbind
 keybind = ctrl+shift+q=unbind
 keybind = ctrl+shift+n=unbind
-keybind = ctrl+shift+page_down=unbind
 keybind = shift+left=unbind
 keybind = super+ctrl+shift+up=unbind
-keybind = alt+eight=unbind
 keybind = shift+page_up=unbind
 keybind = ctrl+alt+shift+j=unbind
 keybind = ctrl+shift+left=unbind
 keybind = super+ctrl+shift+equal=unbind
 keybind = ctrl+zero=unbind
-keybind = alt+three=unbind
 keybind = ctrl+shift+j=unbind
 keybind = ctrl+enter=unbind
-keybind = ctrl+page_up=unbind
 keybind = shift+right=unbind
-keybind = ctrl+tab=unbind
 keybind = ctrl+alt+left=unbind
 keybind = shift+page_down=unbind
 keybind = ctrl+shift+right=unbind
-keybind = ctrl+shift+page_up=unbind
-keybind = alt+nine=unbind
-keybind = ctrl+shift+t=unbind
 keybind = shift+down=unbind
 keybind = super+ctrl+shift+left=unbind
-keybind = ctrl+shift+tab=unbind
-keybind = alt+two=unbind
 keybind = ctrl+alt+down=unbind
 keybind = super+ctrl+shift+down=unbind
 keybind = super+ctrl+shift+right=unbind
-keybind = alt+four=unbind
 keybind = ctrl+shift+e=unbind
 keybind = ctrl+alt+right=unbind
 keybind = alt+f4=close_window
-keybind = alt+one=unbind
 keybind = ctrl+shift+enter=unbind
 keybind = shift+home=unbind
 keybind = super+ctrl+left_bracket=unbind
-keybind = alt+six=unbind
-keybind = alt+seven=unbind
 
 # Horizontal window padding. This applies padding between the terminal cells
 # and the left and right window borders. The value is in points, meaning that
@@ -1169,6 +1157,7 @@ window-step-resize = false
 # 
 #   * `end` - Insert the new tab at the end of the tab list.
 window-new-tab-position = current
+window-show-tab-bar = auto
 
 # Background color for the window titlebar. This only takes effect if
 # window-theme is set to ghostty. Currently only supported in the GTK app

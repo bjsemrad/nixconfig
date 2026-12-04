@@ -72,5 +72,18 @@
     ".config/wallpaper/bluewave.png".source = ../../../wallpaper/bluewave.png;
     ".config/wallpaper/retropc.jpg".source = ../../../wallpaper/retropc.jpg;
     ".config/wallpaper/sunset.jpg".source = ../../../wallpaper/sunset.jpg;
+    ".config/wallpaper/alpine-lake.jpg".source = ../../../wallpaper/alpine-lake.jpg;
+    ".config/wallpaper/forest-winter-snowy-norway-spruce-sunset-snow-covered-cold.jpg".source = ../../../wallpaper/forest-winter-snowy-norway-spruce-sunset-snow-covered-cold.jpg;
+    ".config/wallpaper/honeycomb-hexagons.jpg".source = ../../../wallpaper/honeycomb-hexagons.jpg;
+    ".config/wallpaper/honor-win-stock.jpg".source = ../../../wallpaper/honor-win-stock.jpg;
+    ".config/wallpaper/lofoten-mountains.jpg".source = ../../../wallpaper/lofoten-mountains.jpg;
+    ".config/wallpaper/metallic-curves.jpg".source = ../../../wallpaper/metallic-curves.jpg;
+    ".config/wallpaper/mountain-peaks-teal.jpg".source = ../../../wallpaper/mountain-peaks-teal.jpg;
+    ".config/wallpaper/particles-cloud.jpg".source = ../../../wallpaper/particles-cloud.jpg;
+    ".config/wallpaper/ship-mountains.jpg".source = ../../../wallpaper/ship-mountains.jpg;
+    ".config/wallpaper/snow-mountains.jpg".source = ../../../wallpaper/snow-mountains.jpg;
+    ".config/wallpaper/snowy-mountains.jpg".source = ../../../wallpaper/snowy-mountains.jpg;
+    ".config/wallpaper/surreal-cherry.jpg".source = ../../../wallpaper/surreal-cherry.jpg;
+    ".config/wallpaper/thick-forest-misty.jpg".source = ../../../wallpaper/thick-forest-misty.jpg;
   };
 }
