@@ -2,7 +2,7 @@
   description = "NixOS Configuration";
   inputs = {
     nixpkgs = {
-      url = "github:NixOS/nixpkgs/nixos-26.05";
+      url = "github:NixOS/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-unstable = {
@@ -14,7 +14,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -79,20 +79,20 @@
       type = "git";
       url = "https://github.com/YaLTeR/niri";
       ref = "refs/tags/v26.04";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     mangowm = {
       type = "git";
       url = "https://github.com/mangowm/mango";
       ref = "refs/tags/0.18.1";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # inputs.nixpkgs.follows = "nixpkgs";
     };
 
     quickshell = {
       type = "git";
       url = "https://github.com/quickshell-mirror/quickshell";
-      ref = "refs/tags/v0.3.0";
+      ref = "refs/tags/v0.3.2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

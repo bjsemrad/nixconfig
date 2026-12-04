@@ -36,7 +36,7 @@
   };
 
   home.pointerCursor = {
-    gtk.enable = true;
+    enable = true;
     package = pkgs.xcursor-pro; # bibata-cursors;
     name = "XCursor-Pro-Dark"; # "Bibata-Modern-Classic";
     size = 24;
