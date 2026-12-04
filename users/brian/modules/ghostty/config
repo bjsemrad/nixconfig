@@ -357,7 +357,7 @@ freetype-load-flags = hinting,force-autohint,monochrome,autohint
 #   - macOS: titlebar tabs style is not updated when switching themes.
 # 
 
-theme = kanso-ink
+theme = kanso-hai
 #onedark-darker 
 
 # If you select across cells with differing foregrounds and backgrounds, the

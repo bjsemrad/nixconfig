@@ -2314,11 +2314,11 @@
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
-        "lastModified": 1796306017,
-        "narHash": "sha256-fEv5dAv1D4yh47SvycgIAnio8l/GkObbDnyUtDjweCY=",
+        "lastModified": 1796403998,
+        "narHash": "sha256-kg+SX4iepGKZGKSz9ZMGSmCHtcxYX7yg8TL1AZWn4Io=",
         "owner": "lukasl-dev",
         "repo": "pi.nix",
-        "rev": "f8d38ca949ad5703f96a161984984a30dddab667",
+        "rev": "5f43ab539d813f58a84f8bbbfa98220fe8af4d6c",
         "type": "github"
       },
       "original": {

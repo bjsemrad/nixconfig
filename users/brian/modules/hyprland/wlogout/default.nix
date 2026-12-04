@@ -6,7 +6,7 @@ let
     background = "#121212";
     surfaceContainer = "#2a2a2a";
     surfaceText = "#bebebe";
-    accent = "#61afef";
+    accent = "#7fb4ca"; # kanso-ink blue, same as hyprland col.active_border
     fontFamily = "JetBrainsMono Nerd Font Propo";
   };
 
