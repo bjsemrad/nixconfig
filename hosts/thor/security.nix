@@ -28,6 +28,14 @@ in
 
   environment.systemPackages = [ sshUnlock ];
 
+  # gcr-ssh-agent only puts SSH_AUTH_SOCK in the systemd user environment, which
+  # shells started from the compositor don't inherit — point them at it too.
+  environment.extraInit = ''
+    if [ -z "$SSH_AUTH_SOCK" ] && [ -n "$XDG_RUNTIME_DIR" ]; then
+      export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
+    fi
+  '';
+
   # Before every ssh connection (including git over ssh): if the agent holds no
   # key yet, unlock it with the fingerprint. If that fails or is cancelled, the
   # Match simply doesn't apply and ssh falls back to the usual passphrase prompt.
