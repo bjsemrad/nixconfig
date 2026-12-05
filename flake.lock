@@ -240,6 +240,26 @@
         "type": "github"
       }
     },
+    "disko": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796026689,
+        "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+        "owner": "nix-community",
+        "repo": "disko",
+        "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "disko",
+        "type": "github"
+      }
+    },
     "epochctl": {
       "inputs": {
         "nixpkgs": [
@@ -627,11 +647,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796067365,
-        "narHash": "sha256-GMsuhRbsixRg99kZt8tELXirgzTHQw5YYjYPiJDjjvE=",
+        "lastModified": 1796442867,
+        "narHash": "sha256-vc76y0ChESUL4pTXJ+PNvgVJLDvauOrU27hgawpK3bQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "475da2fb56cd614867ca5609822d0423463df245",
+        "rev": "945015d13ccc171a2d58cc5dff9c0ed4331549e1",
         "type": "github"
       },
       "original": {
@@ -2125,11 +2145,11 @@
     },
     "nixpkgs_13": {
       "locked": {
-        "lastModified": 1772736753,
-        "narHash": "sha256-au/m3+EuBLoSzWUCb64a/MZq6QUtOV8oC0D9tY2scPQ=",
+        "lastModified": 1787814960,
+        "narHash": "sha256-PYZq1qzCJXC2zGI0mH07vrZBsw6DRBAOX0jN1pPtqOQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "917fec990948658ef1ccd07cef2a1ef060786846",
+        "rev": "c27cdad491a991b11ed731760aa2ef8db0cb0410",
         "type": "github"
       },
       "original": {
@@ -2445,6 +2465,7 @@
     "root": {
       "inputs": {
         "alacritty-theme": "alacritty-theme",
+        "disko": "disko",
         "epochshell": "epochshell",
         "ghostty": "ghostty",
         "herdr": "herdr",
@@ -2750,16 +2771,16 @@
         "systems": "systems_11"
       },
       "locked": {
-        "lastModified": 1787166463,
-        "narHash": "sha256-NzWuMhLCqewkH/vwyfRND8yEubRmUSXe/TYA2ldhFl8=",
-        "ref": "refs/tags/v1.102.3",
-        "rev": "53a0d659afa51835dd7a9283873cca44261454f8",
-        "revCount": 11070,
+        "lastModified": 1796355273,
+        "narHash": "sha256-Mgi9NeM+U/Abkz1HCHg0vTrEOS4FJpASmJBGIvIVnPE=",
+        "ref": "refs/tags/v1.106.4",
+        "rev": "495fc46e0376ace00c2c941cafd9d43a7be01e73",
+        "revCount": 11829,
         "type": "git",
         "url": "https://github.com/tailscale/tailscale"
       },
       "original": {
-        "ref": "refs/tags/v1.102.3",
+        "ref": "refs/tags/v1.106.4",
         "type": "git",
         "url": "https://github.com/tailscale/tailscale"
       }

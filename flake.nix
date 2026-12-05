@@ -99,7 +99,7 @@
     tailscale = {
       type = "git";
       url = "https://github.com/tailscale/tailscale";
-      ref = "refs/tags/v1.102.3";
+      ref = "refs/tags/v1.106.4";
     };
 
     ghostty = {
@@ -139,12 +139,6 @@
       url = "github:lukasl-dev/pi.nix";
     };
 
-    # codex = {
-    #   type = "git";
-    #   url = "https://github.com/openai/codex";
-    #   ref = "refs/tags/rust-v0.155.0";
-    # };
-
     # Channels DVR metadata for Pinchflat downloads (hosts/loki/youtub3r.nix). Plain
     # source: scan.rb is run directly by a systemd timer.
     youtub3r = {
@@ -164,6 +158,10 @@
       url = "github:NousResearch/hermes-agent/v2026.9.24";
     };
 
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # rex.url = "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz";
   };
   outputs =
@@ -172,28 +170,9 @@
       nixpkgs,
       home-manager,
       nixos-hardware,
-      alacritty-theme,
-      hyprland,
-      hypridle,
-      hyprlock,
-      hyprpaper,
-      hyprland-systeminfo,
-      hyprpwcenter,
-      waybar,
-      niri,
-      herdr,
-      mangowm,
-      matugen,
-      nix-flatpak,
-      quickshell,
-      tailscale,
-      ghostty,
-      epochshell,
       sops-nix,
-      opencode,
-      pi,
       hermes-agent,
-      # rex,
+      disko,
       ...
     }@inputs:
     let
@@ -271,6 +250,15 @@
           system = "aarch64-linux";
           modules = [
             ./hosts/pi/configuration.nix
+          ];
+          specialArgs = { inherit inputs; };
+        };
+        mimir = lib.nixosSystem {
+          system = "x86_64-linux";
+          modules = [
+            disko.nixosModules.disko
+            sops-nix.nixosModules.sops
+            ./hosts/mimir/configuration.nix
           ];
           specialArgs = { inherit inputs; };
         };

@@ -35,6 +35,10 @@ in
   users.users.pinchflat.uid = 568;
   users.groups.pinchflat.gid = 568;
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "pinchflat-2025.9.26"
+  ];
+
   services.pinchflat = {
     enable = true;
     inherit mediaDir;

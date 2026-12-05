@@ -33,8 +33,11 @@ in
       sshtruenas = "ssh root@truenas.otter-rigel.ts.net";
       sshminecraft = "ssh mine@minecraft.otter-rigel.ts.net";
       tmuxsessionize = "tmux attach-session -t main || tmux new-session -s main";
-      rebuild-baldr = "nixos-rebuild switch -s --flake .#baldr --target-host root@10.0.10.6 --verbose";
-      rebuild-loki = "nixos-rebuild switch -s --flake .#loki --target-host root@10.0.10.7 --verbose";
+      rebuild-baldr = "nixos-rebuild switch -s --flake .#baldr --target-host root@baldr.otter-rigel.ts.net  --use-substitutes -v";
+      rebuild-loki = "nixos-rebuild switch -s --flake .#loki --target-host root@loki.otter-rigel.ts.net  --use-substitutes -v";
+      rebuild-mimir = "nixos-rebuild switch -s --flake .#mimir --target-host root@mimir.otter-rigel.ts.net  --use-substitutes -v";
+      rebuild-pi = "nixos-rebuild switch --flake .#pi --target-host root@10.0.10.222 --build-host root@10.0.10.222 --use-substitutes -v";
+      rebuild-semradpi = "nixos-rebuild switch --flake .#semradpi --target-host root@100.71.233.17 --build-host root@100.71.233.17 --use-substitutes -v";
 
       tailreceive = "sudo tailscale file get .";
       setup-vial = "qmk setup bjsemrad/vial-qmk -H ~/vial-qmk -b vial";
