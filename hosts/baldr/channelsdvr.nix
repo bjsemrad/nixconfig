@@ -47,13 +47,10 @@ in
         device = "/dev/disk/by-uuid/DF77-7273";
         fsType = "exfat";
         options = [
-          "defaults"
           "rw"
-          "user"
           "umask=000"
-          "exec"
           "nofail"
-          "nonempty"
+          "x-systemd.device-timeout=30s" # Give the USB drive time to appear at boot
         ];
       };
 
