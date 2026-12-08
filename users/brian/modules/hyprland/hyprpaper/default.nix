@@ -81,6 +81,7 @@
     ".config/wallpaper/mountain-peaks-teal.jpg".source = ../../../wallpaper/mountain-peaks-teal.jpg;
     ".config/wallpaper/particles-cloud.jpg".source = ../../../wallpaper/particles-cloud.jpg;
     ".config/wallpaper/ship-mountains.jpg".source = ../../../wallpaper/ship-mountains.jpg;
+    ".config/wallpaper/ship-mountains-kanso-hai.jpg".source = ../../../wallpaper/ship-mountains-kanso-hai.jpg;
     ".config/wallpaper/snow-mountains.jpg".source = ../../../wallpaper/snow-mountains.jpg;
     ".config/wallpaper/snowy-mountains.jpg".source = ../../../wallpaper/snowy-mountains.jpg;
     ".config/wallpaper/surreal-cherry.jpg".source = ../../../wallpaper/surreal-cherry.jpg;

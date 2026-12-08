@@ -26,12 +26,6 @@
       # inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # hyprland-scroll-overview = {
-    #   url = "github:yayuuu/hyprland-scroll-overview";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    #   inputs.hyprland.follows = "hyprland";
-    # };
-
     hyprland-systeminfo = {
       type = "git";
       url = "https://github.com/hyprwm/hyprsysteminfo";
@@ -105,7 +99,7 @@
     ghostty = {
       type = "git";
       url = "https://github.com/ghostty-org/ghostty";
-      ref = "refs/tags/v1.3.1";
+      ref = "refs/tags/v1.4.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

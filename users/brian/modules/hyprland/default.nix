@@ -55,14 +55,6 @@
       package = pkgs.gnome-themes-extra;
     };
 
-    # gtk3.extraConfig = {
-    #   gtk-application-prefer-dark-theme = true;
-    # };
-    #
-    # gtk4.extraConfig = {
-    #   gtk-application-prefer-dark-theme = true;
-    # };
-    #
     iconTheme = {
       package = pkgs.kora-icon-theme;
       name = "kora";
@@ -276,7 +268,7 @@
 
           shadow = {
             color = 0x66000000,
-            enabled = true,
+            enabled = false,
             range = 30,
             render_power = 3,
           },
@@ -287,7 +279,7 @@
         },
 
         general = {
-          border_size = 2,
+          border_size = 3,
           col = {
             active_border = blue,
             inactive_border = bg1,
