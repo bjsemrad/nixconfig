@@ -74,18 +74,24 @@ in
   # 2. Hermes gateway service
   services.hermes-agent = {
     enable = true;
-
+    addToSystemPackages = true;
     environment = {
       HASS_URL = "http://10.0.10.9:8123";
       HERMES_DASHBOARD_BASIC_AUTH_USERNAME = "admin";
     };
     environmentFiles = [ config.sops.templates."hermes.env".path ];
 
-    # Browser admin panel (includes the `serve` API for Hermes Desktop).
+    settings.webapp = {
+      enabled = true;
+      host = "0.0.0.0"; # default; see note below
+      port = 9120;
+      public_url = "https://hermes.semrad.net";
+    };
+
+    # retire the old dashboard panel
     backend = {
-      mode = "dashboard";
       host = "0.0.0.0";
-      port = 9119;
+      mode = "serve"; # was probably "dashboard"
     };
 
     # Rendered to $HERMES_HOME/config.yaml and deep-merged over what's on disk,
@@ -110,5 +116,8 @@ in
   environment.systemPackages = [ hermes-admin ];
 
   # Dashboard on the LAN (tailscale0 is already trusted)
-  networking.firewall.allowedTCPPorts = [ cfg.backend.port ];
+  networking.firewall.allowedTCPPorts = [
+    cfg.settings.webapp.port
+    cfg.backend.port
+  ];
 }

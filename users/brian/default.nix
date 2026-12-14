@@ -124,6 +124,7 @@
         kdePackages.qtvirtualkeyboard
         kdePackages.qtwayland
         kdePackages.syntax-highlighting
+        system-config-printer
 
         wakeonlan
         trayscale

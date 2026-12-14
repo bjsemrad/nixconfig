@@ -149,7 +149,7 @@
 
     # Official flake + NixOS module (Tier 2 upstream: main can break, so pin a tag).
     hermes-agent = {
-      url = "github:NousResearch/hermes-agent/v2026.9.24";
+      url = "github:NousResearch/hermes-agent/v1.0.3";
     };
 
     disko = {
