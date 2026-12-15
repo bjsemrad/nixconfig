@@ -233,13 +233,35 @@ in
     keywords = ["shutdown", "poweroff", "off", "halt"]
   '';
 
+  # kanso.nvim's hai (neutral graphite) on the #121212 ground, mapped like kanso-zen.
+  xdg.dataFile."epochshell/themes/kanso-hai.toml".text = ''
+    background = "#121212"
+    surface = "#212226"
+    surfaceVariant = "#36383d"
+    surfaceContainer = "#26282c"
+    surfaceContainerHigh = "#36383d"
+    surfaceContainerHighest = "#5c6066"
+    surfaceText = "#c5c9c7"
+    outline = "#909398"
+    accent = "#7fb4ca"
+    purple = "#a292a3"
+    green = "#8a9a7b"
+    orange = "#b6927b"
+    blue = "#7fb4ca"
+    yellow = "#c4b28a"
+    cyan = "#8ea4a2"
+    red = "#c4746e"
+    bg_blue = "#8ea4a2"
+    bg_yellow = "#c4b28a"
+  '';
+
   programs.epochshell = {
     enable = true;
     configDir = "epochshell";
     autostart = true;
 
     settings = {
-      theme = "matte-black-blue";
+      theme = "kanso-hai";
       barStyle = "centered";
       barSpan = "full";
       panelStyle = "attached";

@@ -13,15 +13,14 @@ elif [ -n "${NIRI_SOCKET:-}" ]; then
   desktop=niri
 elif [ -n "${MANGO_INSTANCE_SIGNATURE:-}" ]; then
   desktop=mango
+elif [ -n "${UMBRIEL_SOCKET:-}" ]; then
+  desktop=umbriel
 fi
 
 case "$desktop" in
   *Hyprland*|*hyprland*)
     echo "Logging out of Hyprland..."
     hyprctl dispatch 'hl.dsp.exit()'
-    # Hyprland leaves hyprland-session.target, and with it graphical-session.target, running
-    # after it exits, so the next compositor's session never starts its services. Take it down.
-    systemctl --user stop hyprland-session.target graphical-session.target || true
     ;;
   *Niri*|*niri*)
     echo "Logging out of Niri..."
@@ -30,6 +29,10 @@ case "$desktop" in
   *Mango*|*mango*)
     echo "Logging out of MangoWC..."
     mmsg dispatch quit
+    ;;
+  *Umbriel*|*umbriel*)
+    echo "Logging out of Umbriel..."
+    umbriel msg session-quit skip-confirmation
     ;;
   *)
     echo "Unknown or unsupported desktop: ${XDG_CURRENT_DESKTOP:-<unset>}"

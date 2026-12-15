@@ -278,9 +278,7 @@
       layer_rule=shield_when_capture:1,no_animation:1,layer_name:^(Bitwarden)$
     '';
     autostart_sh = ''
-      # Same as niri: Hyprland leaves hyprland-session.target (and graphical-session.target) up
-      # when it exits, so make sure epochshell is actually running for this session.
-      systemctl --user stop hyprland-session.target
+      # Same as niri: kick the shell if a previous session left it failed.
       systemctl --user is-active -q epochshell.service || {
         systemctl --user reset-failed epochshell.service
         systemctl --user restart epochoxide.service epochshell.service

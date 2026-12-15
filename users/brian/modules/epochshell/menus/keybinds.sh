@@ -376,6 +376,49 @@ json.dump(entries, sys.stdout)
 PY
 }
 
+umbriel_entries() {
+  local cfg="${XDG_CONFIG_HOME:-$HOME/.config}/umbriel/config.toml"
+  [ -f "$cfg" ] || { echo "[]"; return 0; }
+  python3 - "$cfg" <<'PY'
+import json, shlex, sys, tomllib
+
+try:
+    with open(sys.argv[1], "rb") as f:
+        binds = tomllib.load(f).get("keybinds", {})
+except (OSError, tomllib.TOMLDecodeError):
+    json.dump([], sys.stdout)
+    sys.exit(0)
+
+def title_case(name):
+    return " ".join(w.capitalize() for w in name.replace("-", " ").split())
+
+entries = []
+for combo, spec in binds.items():
+    action = spec.get("action") if isinstance(spec, dict) else spec
+    if not isinstance(action, str) or not action.strip():
+        continue
+    name, _, rest = action.strip().partition(" ")
+    rest = rest.strip()
+    if name in ("spawn", "spawn-floating"):
+        value = f"umbriel msg {name} " + shlex.quote(rest)
+        text = rest if len(rest) <= 80 else rest[:80] + " …"
+        subtext = f"{combo}  ·  {name}"
+    else:
+        value = f"umbriel msg {action.strip()}"
+        text = title_case(name) + (": " + rest if rest else "")
+        subtext = combo
+    entries.append({
+        "text": text,
+        "subtext": subtext,
+        "icon": "",
+        "value": value,
+        "keywords": [name, rest, combo.replace("+", " ")],
+    })
+
+json.dump(entries, sys.stdout)
+PY
+}
+
 EMPTY="[]"
 
 # Same order EpochOxide's compositor detection uses for workspaces: the session's own socket
@@ -391,6 +434,8 @@ if [ -n "${HYPRLAND_INSTANCE_SIGNATURE:-}" ]; then
   hypr_entries
 elif running_niri; then
   niri_entries
+elif [ -n "${UMBRIEL_SOCKET:-}" ] || [ "${XDG_CURRENT_DESKTOP:-}" = umbriel ]; then
+  umbriel_entries
 else
   echo "$EMPTY"
 fi

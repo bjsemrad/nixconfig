@@ -21,6 +21,7 @@
     desktop-hyprland
     desktop-niri
     desktop-mangowc
+    desktop-umbriel
     services-tailscale
     services-network
     services-sound

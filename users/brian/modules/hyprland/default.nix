@@ -57,7 +57,7 @@
 
     iconTheme = {
       package = pkgs.kora-icon-theme;
-      name = "kora";
+      name = "kora-pgrey";
     };
 
   };
@@ -394,20 +394,16 @@
       -- Keybinds   --
       ----------------
 
-      hl.bind("SUPER + CTRL + ALT + SHIFT + S",  function()
-        hl.config({
-            general = {
-                layout = "scrolling",
-            },
-        })
-      end)
-      hl.bind("SUPER + CTRL + ALT + SHIFT + T",  function()
-        hl.config({
-            general = {
-                layout = "dwindle",
-            },
-        })
-      end)
+      local function set_workspace_layout(layout)
+        local ws = hl.get_active_workspace()
+        if not ws then
+          return
+        end
+        hl.workspace_rule({ workspace = tostring(ws.id), layout = layout })
+      end
+
+      hl.bind("SUPER + CTRL + ALT + SHIFT + S", function() set_workspace_layout("scrolling") end)
+      hl.bind("SUPER + CTRL + ALT + SHIFT + T", function() set_workspace_layout("dwindle") end)
 
 
       hl.bind("SUPER + RETURN", exec("ghostty"))

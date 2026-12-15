@@ -73,14 +73,26 @@
       type = "git";
       url = "https://github.com/YaLTeR/niri";
       ref = "refs/tags/v26.04";
-      # inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     mangowm = {
       type = "git";
       url = "https://github.com/mangowm/mango";
       ref = "refs/tags/0.18.1";
-      # inputs.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    umbriel = {
+      type = "git";
+      url = "https://github.com/noctalia-dev/umbriel";
+      ref = "refs/tags/v1.1.0";
+    };
+
+    luciole = {
+      type = "git";
+      url = "https://github.com/noctalia-dev/luciole";
+      ref = "refs/tags/v1.2.0";
     };
 
     quickshell = {
@@ -113,6 +125,10 @@
     herdr = {
       url = "github:herdrdev/herdr/v0.9.5";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    herdr-app-nix = {
+      url = "github:bjsemrad/herdr-app-nix";
     };
 
     matugen = {

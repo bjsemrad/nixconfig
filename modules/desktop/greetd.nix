@@ -15,7 +15,7 @@
       };
       default_session = {
         # Every compositor that registers a display-manager session (Hyprland,
-        # niri, mango via their programs.* modules).
+        # niri, mango, umbriel via their programs.* modules).
         command = "${pkgs.tuigreet}/bin/tuigreet --sessions ${config.services.displayManager.sessionData.desktops}/share/wayland-sessions --remember --remember-user-session --asterisks";
         user = "greeter";
       };

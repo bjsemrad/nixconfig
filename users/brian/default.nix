@@ -14,6 +14,10 @@
     ./modules/hyprland
     ./modules/niri
     ./modules/mango
+    ./modules/umbriel
+    ./modules/luciole
+    ./modules/herdr
+    ./modules/herdr-app
     ./modules/java
     ./modules/gradle
     ./modules/neovim

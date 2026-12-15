@@ -27,12 +27,12 @@ in
           on-timeout = "[ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
             osConfig.programs.hyprland.package
           }/bin/hyprctl dispatch dpms off || ${
-            inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+            osConfig.programs.niri.package
           }/bin/niri msg action power-off-monitors";
           on-resume = "[ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
             osConfig.programs.hyprland.package
           }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })' || ${
-            inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+            osConfig.programs.niri.package
           }/bin/niri msg action power-on-monitors";
         }
       ]
@@ -48,13 +48,13 @@ in
               on-timeout = "([ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
                 osConfig.programs.hyprland.package
               }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"disable\" })' || ${
-                inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+                osConfig.programs.niri.package
               }/bin/niri msg action power-off-monitors) && ${pkgs.systemd}/bin/systemctl suspend";
 
               on-resume = "[ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
                 osConfig.programs.hyprland.package
               }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })' || ${
-                inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+                osConfig.programs.niri.package
               }/bin/niri msg action power-on-monitors";
             }
           ]
@@ -69,13 +69,13 @@ in
               on-timeout = "([ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
                 osConfig.programs.hyprland.package
               }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"disable\" })' || ${
-                inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+                osConfig.programs.niri.package
               }/bin/niri msg action power-off-monitors) && ${pkgs.systemd}/bin/systemctl suspend";
 
               on-resume = "([ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
                 osConfig.programs.hyprland.package
               }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })' || ${
-                inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+                osConfig.programs.niri.package
               }/bin/niri msg action power-on-monitors) && openrgb -p Blue";
             }
           ]
@@ -88,7 +88,7 @@ in
         after_sleep_cmd = "[ -n \"$${HYPRLAND_INSTANCE_SIGNATURE:-}\" ] && ${
           osConfig.programs.hyprland.package
         }/bin/hyprctl dispatch 'hl.dsp.dpms({ action = \"enable\" })' || ${
-          inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri
+          osConfig.programs.niri.package
         }/bin/niri msg action power-on-monitors";
       };
     };
