@@ -102,6 +102,16 @@
   sops.secrets."home-assistant-token" = {
     owner = "brian";
   };
+  # GitHub token for nix, so flake fetches from github.com are authenticated
+  # instead of rate limited.
+  sops.secrets.github_token = {
+    owner = "brian";
+  };
+  sops.templates."nix-access-tokens.conf" = {
+    owner = "brian";
+    content = "access-tokens = github.com=${config.sops.placeholder.github_token}";
+  };
+  nix.extraOptions = "!include ${config.sops.templates."nix-access-tokens.conf".path}";
 
   networking = {
     interfaces = {
