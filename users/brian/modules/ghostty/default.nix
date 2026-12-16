@@ -14,6 +14,7 @@
     ".config/ghostty/themes/kanso-zen".source = ./kanso-zen;
     ".config/ghostty/themes/kanso-ink".source = ./kanso-ink;
     ".config/ghostty/themes/kanso-hai".source = ./kanso-hai;
+    ".config/ghostty/themes/graphite".source = ./graphite;
 
   };
 }

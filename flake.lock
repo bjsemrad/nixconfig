@@ -315,11 +315,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797388411,
-        "narHash": "sha256-esOAPPqfETmgcpUXNqER20C0N9KbkEvqc54Vgvh41Qs=",
+        "lastModified": 1797388786,
+        "narHash": "sha256-OPJlxkr6Hr8lvUobS5FPvSF1BUvXGim5q7mOqM1xT78=",
         "ref": "refs/heads/main",
-        "rev": "406447ffa3ade8b2cfdc281694363c6c363e11b1",
-        "revCount": 306,
+        "rev": "dfff299e8d075cf5e643201f948b4ada87f1d7b2",
+        "revCount": 307,
         "type": "git",
         "url": "https://github.com/bjsemrad/epochshell"
       },
