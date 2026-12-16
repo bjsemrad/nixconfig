@@ -307,24 +307,26 @@ in
       ];
     };
 
-    # Idle handling in the shell rather than hypridle (disabled in modules/hyprland/hypridle):
-    # the same stages as before. thor is the laptop: locks soon and suspends; the desktops lock
-    # late and turn the lights back on after sleep.
+    # Idle handling in the shell rather than hypridle (disabled in modules/hyprland/hypridle).
+    # odin leaves the sleep decision to autosuspend (hosts/odin/power-management.nix): the shell
+    # only sets logind's IdleHint, which autosuspend's LogindSessionsIdle check reads, and still
+    # locks, blanks, and turns the lights back on after sleep. Every other host suspends itself.
     idle =
-      if osConfig.networking.hostName == "thor" then
+      if osConfig.networking.hostName == "odin" then
+        {
+          enable = true;
+          lockAfter = 1800;
+          screenOffAfter = 400;
+          suspendAfter = 0;
+          idleHintAfter = 1800;
+          afterSleepCommand = "openrgb -p Blue";
+        }
+      else
         {
           enable = true;
           lockAfter = 300;
           screenOffAfter = 400;
           suspendAfter = 600;
-        }
-      else
-        {
-          enable = true;
-          lockAfter = 1800;
-          screenOffAfter = 400;
-          suspendAfter = 3600;
-          afterSleepCommand = "openrgb -p Blue";
         };
 
     # Drawn by the shell on a background layer surface rather than by hyprpaper: instant switches

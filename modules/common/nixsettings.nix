@@ -6,6 +6,9 @@
         system = final.stdenv.hostPlatform.system;
         config.allowUnfree = true;
       };
+      # Neovim comes from unstable, so its wrapper must too: 0.13 renamed
+      # nvim.desktop to org.neovim.nvim.desktop and the stable wrapper breaks.
+      wrapNeovimUnstable = final.unstable.wrapNeovimUnstable;
     })
   ];
 
