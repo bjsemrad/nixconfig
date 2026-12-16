@@ -262,11 +262,12 @@ in
 
     settings = {
       theme = "kanso-hai";
-      barStyle = "centered";
-      barSpan = "full";
+      barStyle = "full";
       panelStyle = "attached";
-      statusStyle = "dashboard";
-      workspaceStyle = "ledge";
+      launcherStyle = "attached";
+      statusStyle = "individual";
+      workspaceStyle = "minimap";
+      workspaceIconLimit = 4;
       barOpacity = 1;
     };
 
