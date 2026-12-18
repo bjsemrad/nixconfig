@@ -182,7 +182,7 @@
           output = "eDP-1",
           mode = "preferred",
           position = "auto",
-          scale = 1.333333,
+          scale = 1.5,
           vrr = 1,
         })
 
@@ -197,24 +197,15 @@
           output = "DP-3",
           mode = "3840x2560@60",
           position = "auto",
-          scale = 1.333333,
+          scale = 1.6,
         })
 
         hl.monitor({
           output = "DP-2",
           mode = "3840x2560@60",
           position = "auto",
-          scale = 1.333333,
+          scale = 1.6,
         })
-
-        hl.monitor({
-          output = "DP-2",
-          mode = "3840x2560@60",
-          position = "auto",
-          scale = 1.333333,
-        })
-
-
 
         hl.monitor({
           output = "",
@@ -279,7 +270,7 @@
         },
 
         general = {
-          border_size = 3,
+          border_size = 2,
           col = {
             active_border = blue,
             inactive_border = bg1,
@@ -525,9 +516,11 @@
         -- hl.exec_cmd("systemctl --user restart --now epochshell")
 
         -- force_zero_scaling leaves XWayland apps at native pixels; tell them the
-        -- 1.33 scale via Xft.dpi (96 * 1.333) so they size themselves up crisply.
-        if hostname == "thor" or hostname == "odin" then
-          hl.exec_cmd("echo 'Xft.dpi: 128' | ${pkgs.xrdb}/bin/xrdb -merge")
+        -- output scale via Xft.dpi (96 * scale) so they size themselves up crisply.
+        if hostname == "thor" then
+          hl.exec_cmd("echo 'Xft.dpi: 144' | ${pkgs.xrdb}/bin/xrdb -merge")
+        elseif hostname == "odin" then
+          hl.exec_cmd("echo 'Xft.dpi: 154' | ${pkgs.xrdb}/bin/xrdb -merge")
         end
       end)
 

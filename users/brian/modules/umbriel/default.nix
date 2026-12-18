@@ -9,18 +9,18 @@ let
     {
       thor = {
         "eDP-1" = {
-          scale = 1.333333;
+          scale = 1.5;
           vrr = "fullscreen";
         };
       };
       odin = {
         "DP-3" = {
           mode = "3840x2560@60";
-          scale = 1.333333;
+          scale = 1.6;
         };
         "DP-2" = {
           mode = "3840x2560@60";
-          scale = 1.333333;
+          scale = 1.6;
         };
       };
     }
@@ -52,25 +52,82 @@ let
   );
 
   workspaceRules = [
-    [ 1 "^firefox$" ]
-    [ 2 "^discord$" ]
-    [ 2 "^org[.]signal[.]Signal$" ]
-    [ 3 "^Proton Mail$" ]
-    [ 3 "^webapp-gmail$" ]
-    [ 3 "^webapp-protonmail$" ]
-    [ 4 "^Alacritty$" ]
-    [ 4 "^kitty$" ]
-    [ 4 "^com[.]mitchellh[.]ghostty$" ]
-    [ 5 "^jetbrains-idea$" ]
-    [ 5 "^Code$" ]
-    [ 5 "^code-url-handler$" ]
-    [ 6 "^steam$" ]
-    [ 7 "^webapp-todo$" ]
-    [ 8 "^webapp-applemusic$" ]
-    [ 9 "^Cider$" ]
-    [ 9 "^webapp-chatgpt$" ]
-    [ 9 "^webapp-claude-ai$" ]
-    [ 10 "^BambuStudio$" ]
+    [
+      1
+      "^firefox$"
+    ]
+    [
+      2
+      "^discord$"
+    ]
+    [
+      2
+      "^org[.]signal[.]Signal$"
+    ]
+    [
+      3
+      "^Proton Mail$"
+    ]
+    [
+      3
+      "^webapp-gmail$"
+    ]
+    [
+      3
+      "^webapp-protonmail$"
+    ]
+    [
+      4
+      "^Alacritty$"
+    ]
+    [
+      4
+      "^kitty$"
+    ]
+    [
+      4
+      "^com[.]mitchellh[.]ghostty$"
+    ]
+    [
+      5
+      "^jetbrains-idea$"
+    ]
+    [
+      5
+      "^Code$"
+    ]
+    [
+      5
+      "^code-url-handler$"
+    ]
+    [
+      6
+      "^steam$"
+    ]
+    [
+      7
+      "^webapp-todo$"
+    ]
+    [
+      8
+      "^webapp-applemusic$"
+    ]
+    [
+      9
+      "^Cider$"
+    ]
+    [
+      9
+      "^webapp-chatgpt$"
+    ]
+    [
+      9
+      "^webapp-claude-ai$"
+    ]
+    [
+      10
+      "^BambuStudio$"
+    ]
   ];
 
   floatApps = [
@@ -142,7 +199,7 @@ in
       };
 
       appearance = {
-        border_width = 3;
+        border_width = 2;
         corner_radius = 10;
         blur.radius = 3;
       };
@@ -254,31 +311,32 @@ in
       }
       // workspaceBinds;
 
-      window_rule =
-        [ { blur = true; } ]
-        ++ map (r: {
-          match.app_id = builtins.elemAt r 1;
-          default_workspace = builtins.elemAt r 0;
-        }) workspaceRules
-        ++ map (app: {
-          match.app_id = app;
+      window_rule = [
+        { blur = true; }
+      ]
+      ++ map (r: {
+        match.app_id = builtins.elemAt r 1;
+        default_workspace = builtins.elemAt r 0;
+      }) workspaceRules
+      ++ map (app: {
+        match.app_id = app;
+        default_floating = true;
+      }) floatApps
+      ++ [
+        {
+          match.app_id = "^Bitwarden$";
+          block_capture = true;
+        }
+        {
+          match.title = "^(Picture-in-Picture|Picture in picture)$";
           default_floating = true;
-        }) floatApps
-        ++ [
-          {
-            match.app_id = "^Bitwarden$";
-            block_capture = true;
-          }
-          {
-            match.title = "^(Picture-in-Picture|Picture in picture)$";
-            default_floating = true;
-            default_position = {
-              x = 20;
-              y = 20;
-              anchor = "bottom_right";
-            };
-          }
-        ];
+          default_position = {
+            x = 20;
+            y = 20;
+            anchor = "bottom_right";
+          };
+        }
+      ];
 
       layer_rule = [
         {

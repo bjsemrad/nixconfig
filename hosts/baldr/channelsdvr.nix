@@ -46,6 +46,7 @@ in
       "/mnt/dvr" = {
         device = "/dev/disk/by-uuid/DF77-7273";
         fsType = "exfat";
+        noCheck = true; # Boot-time fsck of the 1TB drive delays Channels startup for minutes
         options = [
           "rw"
           "umask=000"
