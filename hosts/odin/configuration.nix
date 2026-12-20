@@ -142,6 +142,7 @@
       "dialout"
       "podman"
       "docker"
+      "cdrom"
     ];
     shell = pkgs.zsh;
     packages = with pkgs; [ ];

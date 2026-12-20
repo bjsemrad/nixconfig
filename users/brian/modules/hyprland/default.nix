@@ -66,7 +66,8 @@
     enable = true;
     style = {
       name = "adwaita-dark";
-      package = pkgs.adwaita-qt6;
+      package = [ pkgs.adwaita-qt pkgs.adwaita-qt6 ];
+      #package = pkgs.adwaita-qt6;
     };
     platformTheme.name = "qtct";
   };

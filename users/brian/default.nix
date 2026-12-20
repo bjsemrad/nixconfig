@@ -135,6 +135,7 @@
         wayfreeze
         inputs.herdr.packages.${pkgs.stdenv.hostPlatform.system}.herdr
 
+        makemkv
         satty
         mpv
         zathura
