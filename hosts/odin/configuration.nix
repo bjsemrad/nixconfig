@@ -167,6 +167,7 @@
   environment.systemPackages = with pkgs; [
     nut
     sbctl
+    makemkv
   ];
 
   # This value determines the NixOS release from which the default
