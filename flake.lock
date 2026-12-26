@@ -2068,11 +2068,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1798198005,
-        "narHash": "sha256-t14xMSez8GbHLJc1ZN+X1s1xQcZmaor+Tbjhg5WeeJ0=",
+        "lastModified": 1798301337,
+        "narHash": "sha256-mMkFI51qykggKq8Ad/dP+o3ezpJrFj6h3aGl+RGw6tU=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "59f3954e7d118fec6b5e002821e36bbf5d246bab",
+        "rev": "c9ac4ad6463f8ad06d145ba850c41260a1048df6",
         "type": "github"
       },
       "original": {
@@ -2402,11 +2402,11 @@
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
-        "lastModified": 1798213786,
-        "narHash": "sha256-UMCZY1HAnirZpnVhefaKiHNduKNJgTmuIoBTL8IsjpE=",
+        "lastModified": 1798297108,
+        "narHash": "sha256-Iv/h+c0bQyiq2N74O/0gPdE+dFCyP0anCKAP8JmHHh0=",
         "owner": "lukasl-dev",
         "repo": "pi.nix",
-        "rev": "fe6fa88dc2d77ccb5ffbddc4fd0d91b4ad64b96b",
+        "rev": "dc24319ffa3e5a46b6831be45e4b5de85e43f28d",
         "type": "github"
       },
       "original": {
