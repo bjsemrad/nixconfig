@@ -72,7 +72,7 @@
     niri = {
       type = "git";
       url = "https://github.com/YaLTeR/niri";
-      ref = "refs/tags/v26.04";
+      ref = "refs/tags/v26.12";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

@@ -374,4 +374,8 @@ in
     After = [ "epochoxide.service" ];
   };
 
+  # PartOf only carries stops: when a switch stops and starts epochoxide, the shell
+  # stays down. Wants makes starting epochoxide bring the shell back with it.
+  systemd.user.services.epochoxide.Unit.Wants = [ "epochshell.service" ];
+
 }
