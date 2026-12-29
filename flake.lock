@@ -2401,11 +2401,11 @@
         "nixpkgs-x86_64-darwin": "nixpkgs-x86_64-darwin"
       },
       "locked": {
-        "lastModified": 1798485119,
-        "narHash": "sha256-fz2xy+ECsTHFF+vbvyItuo6V0By0Mgj03qmBboq2KaY=",
+        "lastModified": 1798562311,
+        "narHash": "sha256-q5D0pgrfJWzZTcv2XTUFjJNf2Af8m3Z9UdBC9qddZKo=",
         "owner": "lukasl-dev",
         "repo": "pi.nix",
-        "rev": "85a13755c94885adedac16ac48b98dd09c17d510",
+        "rev": "7eaf8a97766c2e17d6c18c4001b011f2f6233cb1",
         "type": "github"
       },
       "original": {
