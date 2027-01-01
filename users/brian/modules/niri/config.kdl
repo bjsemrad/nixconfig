@@ -172,9 +172,8 @@ layout {
     border {
         // The settings are the same as for the focus ring.
         // If you enable the border, you probably want to disable the focus ring.
-        // on (matches Hyprland: 3px, kanso-hai blue / bg1)
 
-        width 3
+        width 2
         active-color "#7fb4ca"
         inactive-color "#282c34"
 
@@ -227,8 +226,8 @@ layout {
     // Top and bottom struts will simply add outer gaps in addition to the area occupied by
     // layer-shell panels and regular gaps.
     struts {
-        left 6
-        right 6
+        left 0
+        right 0
         // top 64
         // bottom 64
     }
