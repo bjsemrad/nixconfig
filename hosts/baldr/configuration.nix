@@ -118,7 +118,7 @@
 
   services.omada-controller = {
     enable = true;
-    version = "6.3.0.112";
+    version = "6.4.0.57";
   };
 
   services.nginx-proxy-manager = {
